@@ -1,92 +1,62 @@
-Bike Sales Dashboard Analysis Report
-Executive Summary
+Business Insights
+Business Insights ka matlab hai data analysis karne ke baad jo important patterns, trends aur findings saamne aati hain.
+Dashboard 1: Market Overview & Brand Analysis
+1. Distribution of Bikes Across States
 
-This dashboard analyzes 1,283 bike sales records across multiple Indian states and brands. It provides insights into pricing, resale value, mileage, fuel type distribution, and manufacturing trends.
+The analysis shows that bike listings are distributed relatively evenly across all 10 states. Punjab has the highest number of records with 1,051 bikes, while West Bengal has the lowest with 971 bikes. This indicates that no single state dominates the dataset in terms of listing volume.
 
-Key KPIs
-KPI	Value	Insight
-Total Bikes	1,283	Large dataset suitable for trend analysis
-Average Selling Price	₹224,329	Mid-range bike market dominates
-Average Resale Price	₹133,829	Around 60% of original selling price retained
-Average Mileage	67.19 km/l (Dashboard appears to display 671889.26 due to formatting error)	Indicates good fuel efficiency across models
+2. Brand-Wise Bike Distribution
 
-⚠️ Dashboard Issue:
-The "Average Mileage" KPI appears incorrectly formatted as 671889.26 instead
+The dataset includes 8 different bike brands, and their listing counts are relatively balanced. This suggests that the dataset provides a fairly broad representation of different brands rather than being heavily concentrated in just one brand.
 
-give the insight of this dashboard and dataset , which i can apply in my github
+3. Seller Type Distribution
 
-Based on your dataset and dashboard, here is a professional Insights Report that you can directly add to a reports/Bike_Sales_Insights.md file in your GitHub repository.
+Dealer listings account for 5,035 records (50.35%), while Individual sellers account for 4,965 records (49.65%). The difference is very small, indicating almost equal participation from both seller categories.
 
-📊 Bike Sales Dashboard Insights
-Project Overview
+4. Average Bike Price by Brand
 
-This dashboard analyzes 1,283 bike sales records across multiple Indian states and brands. It provides insights into bike pricing, resale value, mileage, fuel type distribution, and manufacturing trends, helping understand customer preferences and market performance.
+Bajaj has the highest average bike price, while Honda has the lowest among the brands analyzed. However, the price difference is relatively small, suggesting that brand alone may not explain the complete variation in used-bike prices.
 
-📈 Key Performance Indicators (KPIs)
-Metric	Value
-Total Bikes	1,283
-Average Selling Price	₹224,329
-Average Resale Price	₹133,829
-Average Mileage	67.19 km/l (Expected)
-Insight
-The dataset contains 1,283 bike listings, providing a reliable sample for analysis.
-Bikes retain approximately 60% of their original selling price on average.
-The average selling price indicates a market focused on mid-range premium motorcycles.
-🔹 Brand Performance
-Insight
-Kawasaki has the highest number of listed bikes, indicating strong availability in the dataset.
-Yamaha, KTM, and Royal Enfield also have high listing volumes, showing strong market presence.
-Honda and Bajaj have comparatively fewer listings.
-Business Insight
+5. Fuel Type Distribution
 
-High listing volume may indicate strong customer demand or a larger second-hand market for these brands.
+The dataset contains Electric, Hybrid, and Petrol bikes with a relatively balanced distribution. This indicates that the records cover multiple fuel categories, allowing comparisons across different vehicle types.
+Dashboard 2: Pricing & Resale Value Analysis
+1. Average Resale Value Retention
 
-💰 Average Price by Brand
-Insight
-Bajaj has the highest average selling price in this dataset.
-Hero and Yamaha also maintain competitive average prices.
-Honda has the lowest average selling price among the major brands.
-Business Insight
+The average resale value retention is approximately 60%. This means that, on average, the resale price in this dataset is around 60% of the original listed bike price. It provides a useful reference for understanding the difference between original price and resale value.
 
-Premium pricing does not necessarily depend on brand popularity; it is also influenced by model type, manufacturing year, and engine capacity.
+2. Brand-Wise Resale Price Comparison
 
-⛽ Fuel Type Distribution
-Fuel Type	Share
-Hybrid	34%
-Electric	33%
-Petrol	33%
-Insight
+Bajaj has the highest average resale price at approximately ₹1.37 lakh, while Honda has the lowest at approximately ₹1.31 lakh. The difference is relatively small, indicating that resale values are fairly close across the analyzed brands.
 
-The sales distribution is almost equally divided among all three fuel types.
+3. Resale Price by Year of Manufacture
 
-Business Insight
+The year-wise analysis shows fluctuations in average resale prices between 2015 and 2024. The highest average resale price appears around 2017, while the lowest appears around 2020. However, there is no consistent upward or downward trend across the years.
 
-The market shows a balanced customer preference, indicating growing acceptance of electric and hybrid bikes alongside traditional petrol motorcycles.
+4. Average Price vs Average Resale Price
 
-📅 Manufacturing Year Trend
-Insight
-Bike listings fluctuate across manufacturing years.
-Sales decline slightly between 2016–2021.
-Listings increase again in 2022–2024, indicating growing availability of newer bikes.
-Business Insight
+The comparison shows that average resale prices are lower than average original bike prices across all brands. This highlights the difference between the listed bike price and its resale value in the dataset.
 
-Customers are increasingly interested in newer models with improved technology and better fuel efficiency.
+5. Bike Price Distribution
 
-🏍️ Dataset Observations
+Bike records are distributed fairly evenly across the seven price ranges. The price range starting at ₹2,00,031 has the highest number of records (1,498), while the range starting at ₹3,00,031 has the lowest (1,375). This indicates that no single price range overwhelmingly dominates the dataset.
+Dashboard 3: Vehicle & Ownership Insights
+1. Average Mileage by Brand
 
-The dataset contains valuable attributes including:
+TVS has the highest average mileage at approximately 67.9 km/l, while Royal Enfield has the lowest at approximately 66.7 km/l. The difference is small, showing that average mileage values are relatively similar across brands. These results should be interpreted cautiously because the dataset also includes Electric bikes.
 
-Brand
-Model
-State
-Selling Price
-Resale Price
-Mileage
-Fuel Type
-Engine Capacity
-Owner Type
-Seller Type
-Insurance Status
-Registration Year
+2. Insurance Status Distribution
 
-These fields enable comprehensive market analysis and customer behavior insights.
+The analysis shows that 3,321 bikes (33.21%) have Active insurance, 3,429 bikes (34.29%) have Expired insurance, and 3,250 bikes (32.50%) have Not Available insurance information. Expired insurance is the largest category, which highlights the importance of checking insurance details before purchasing a used bike.
+
+3. Owner Type Distribution
+
+First-owner bikes account for 3,407 records (34.07%), Second-owner bikes account for 3,336 records (33.36%), and Third-owner bikes account for 3,257 records (32.57%). The distribution is relatively balanced, although First-owner bikes form the largest category.
+
+4. Average Daily Distance by Fuel Type
+
+Electric bikes show the highest average daily distance at approximately 43 km, followed by Petrol at 42.4 km and Hybrid at 42.1 km. The differences are small, suggesting that average daily distance is quite similar across the fuel categories.
+
+5. Owner Type by Seller Type
+
+The analysis shows that both Dealers and Individual sellers have a similar distribution of ownership categories. First-owner bikes form the largest group for both seller types, with 1,712 Dealer listings and 1,695 Individual listings.

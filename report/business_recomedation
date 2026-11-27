@@ -1,20 +1,70 @@
-Business Recommendations
-1. Focus on Premium Brands
+Business Recommendation
+Business Recommendations ka matlab hai insights ko use karke practical actions suggest karna, jisse buyers, sellers, dealers aur online marketplaces better decisions le sakein.
+Dashboard 1: Market Overview & Brand Analysis
+1. Improve State-Wise Listing Visibility
 
-Brands like Kawasaki, Yamaha, and Royal Enfield consistently dominate listings and should receive priority in inventory planning.
+Online marketplaces should provide state-wise filters and location-based search options. Since bike listings are distributed across multiple states, buyers should be able to compare available bikes in different locations instead of limiting their search to one state.
 
-2. Increase Electric Bike Inventory
+2. Provide Better Brand Comparison Options
 
-Electric bikes represent nearly one-third of the market, indicating increasing customer acceptance and future growth potential.
+Marketplaces should allow buyers to compare different brands based on average price, resale price, mileage, and other available vehicle details. This can help customers make more informed decisions instead of choosing a bike based only on brand popularity.
 
-3. Promote High Resale Value Models
+3. Support Both Dealer and Individual Sellers
 
-Models with strong resale value can be highlighted in marketing campaigns to attract value-conscious buyers.
+Since Dealer and Individual listings are almost equally distributed, online platforms should provide useful features for both seller categories. These may include easy listing management, clear vehicle information, and transparent pricing options.
 
-4. Optimize Pricing Strategy
+4. Use Brand-Wise Pricing Benchmarks
 
-Compare selling prices across brands and models to identify underpriced or overpriced listings and improve pricing decisions.
+Dealers and sellers can use average brand-wise prices as a starting reference while setting listing prices. However, they should also consider the bike's condition, manufacturing year, ownership history, and maintenance records before deciding the final price.
 
-5. Target Newer Manufacturing Years
+5. Improve Fuel Type-Based Search
 
-Recent manufacturing years (2022–2024) show strong market activity, making them ideal for promotional campaigns.
+Marketplaces should provide separate filters for Electric, Hybrid, and Petrol bikes. This will help buyers compare vehicles according to their requirements, usage preferences, and budget.
+Dashboard 2: Pricing & Resale Value Analysis
+1. Use Resale Retention as a Pricing Reference
+
+Sellers can use the approximately 60% average resale retention as an initial reference while estimating resale prices. However, the final price should also depend on vehicle condition, brand, age, ownership history, and market demand.
+
+2. Consider Brand-Wise Resale Benchmarks
+
+Dealers and sellers should compare brand-wise average resale values before setting their listing prices. Since the difference between the highest and lowest brand averages is relatively small, sellers should avoid assuming that a particular brand automatically guarantees a much higher resale price.
+
+3. Avoid Depending Only on Manufacturing Year
+
+The analysis does not show a consistent resale price trend across manufacturing years. Therefore, buyers and sellers should consider other factors, such as vehicle condition, kilometres driven, maintenance history, and ownership details, instead of relying only on manufacturing year.
+
+4. Maintain Competitive and Transparent Pricing
+
+Online marketplaces should provide price comparison features so buyers can evaluate similar bike listings. Transparent pricing can help buyers understand whether a listing is reasonably priced compared with other available options.
+
+5. Provide Price Range Filters
+
+Since bike listings are spread across multiple price ranges, marketplaces should provide flexible budget filters. This will help buyers quickly identify bikes that match their budget and compare options within the same price category.
+Dashboard 3: Vehicle & Ownership Insights
+1. Make Insurance Verification a Priority
+
+Buyers should verify insurance documents before purchasing a used bike. Since only 33.21% of records show Active insurance, while the remaining records are marked Expired or Not Available, insurance verification should be an important step in the buying process.
+
+2. Provide Clear Ownership History
+
+Online marketplaces should clearly display whether a bike is First-owner, Second-owner, or Third-owner. Buyers can use this information to evaluate ownership history before making a purchase decision.
+
+3. Consider Mileage Along with Vehicle Condition
+
+Buyers should compare mileage across brands but should not make purchasing decisions based only on average mileage. Vehicle condition, service history, fuel type, and actual usage should also be considered.
+
+4. Analyze Usage Patterns by Fuel Type
+
+Dealers and marketplaces can use daily distance information to understand the usage patterns of different fuel categories. This information can help them provide more relevant vehicle comparisons to customers.
+
+5. Improve Vehicle Listing Transparency
+
+Sellers should provide accurate information about insurance, ownership history, mileage, and vehicle condition. Marketplaces can encourage complete vehicle details through structured listing forms and verification features.
+
+3. Overall Business Impact
+In this project, the analysis provides useful information for different stakeholders:
+Stakeholder	How the analysis helps
+Buyers	Compare prices, brands, ownership and insurance details.
+Sellers	Understand resale benchmarks and competitive pricing.
+Dealers	Compare brand performance and ownership distribution.
+Online Marketplaces	Improve filters, listing transparency and customer experience.
