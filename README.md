@@ -1,8 +1,8 @@
-# 🏍️ Used Bike Market Analysis
+# Used Bike Market Analysis
 
 ### A Data-Driven Analysis of Bike Pricing, Resale Value and Market Distribution
 
-## 📌 Project Overview
+## Project Overview
 
 The **Used Bike Market Analysis** project focuses on analyzing used bike listings to understand pricing patterns, resale values, brand performance, ownership distribution, and insurance status.
 
@@ -10,7 +10,7 @@ The project uses Microsoft Excel to transform raw data into meaningful insights 
 
 The analysis is based on **10,000 used bike records** covering different brands, models, states, fuel types, and ownership categories.
 
-## 🎯 Project Objectives
+## Project Objectives
 
 - Analyze the distribution of used bike listings across different states and brands.
 - Compare average bike prices and resale prices across brands.
@@ -20,7 +20,7 @@ The analysis is based on **10,000 used bike records** covering different brands,
 - Compare mileage across brands and daily distance across fuel types.
 - Build interactive dashboards to support data-driven decisions.
 
-## 🛠️ Tools & Technologies
+## Tools & Technologies
 
 - **Microsoft Excel**
 - PivotTables
@@ -29,7 +29,7 @@ The analysis is based on **10,000 used bike records** covering different brands,
 - KPI Cards
 - Data Analysis & Visualization
 
-## 📊 Project Dashboards
+## Project Dashboards
 
 The project contains three interactive dashboards.
 
@@ -38,6 +38,7 @@ The project contains three interactive dashboards.
 This dashboard provides an overview of the used bike listings and market distribution.
 
 **Key Analysis:**
+
 - Total Bikes and Total Brands
 - Average Bike Price and Average Resale Price
 - Average Mileage and Daily Distance
@@ -52,6 +53,7 @@ This dashboard provides an overview of the used bike listings and market distrib
 This dashboard focuses on bike pricing patterns and resale value comparisons.
 
 **Key Analysis:**
+
 - Average Bike Price
 - Average Resale Price
 - Average Resale Retention
@@ -65,13 +67,14 @@ This dashboard focuses on bike pricing patterns and resale value comparisons.
 This dashboard analyzes vehicle characteristics, ownership patterns, and insurance information.
 
 **Key Analysis:**
+
 - Average Mileage by Brand
 - Insurance Status Distribution
 - Owner Type Distribution
 - Average Daily Distance by Fuel Type
 - Owner Type by Seller Type
 
-## 🔍 Key Insights
+## Key Insights
 
 - The dataset contains **10,000 bike records** across **8 brands** and **10 states**.
 - Punjab has the highest number of bike records, while West Bengal has the lowest.
@@ -85,7 +88,7 @@ This dashboard analyzes vehicle characteristics, ownership patterns, and insuran
 
 *Note: These findings represent only the available dataset and should not be treated as conclusions about the entire Indian used-bike market.*
 
-## 💡 Business Recommendations
+## Business Recommendations
 
 - Buyers should compare bike condition, ownership history, and insurance status before purchasing.
 - Buyers should not depend only on brand name when evaluating resale prices.
@@ -94,7 +97,7 @@ This dashboard analyzes vehicle characteristics, ownership patterns, and insuran
 - Dealers and online marketplaces should provide clear filters for brand, price, ownership, and insurance status.
 - Marketplaces should make insurance information easily visible to help buyers make informed decisions.
 
-## 📁 Project Structure
+## Project Structure
 
 ```text
 Used-Bike-Market-Analysis/
@@ -115,7 +118,7 @@ Used-Bike-Market-Analysis/
 
 *Folder and file names are suggested. Update them according to your actual repository structure.*
 
-## ⚠️ Data Limitations
+## Data Limitations
 
 - The analysis is based on 10,000 available bike records, not the entire Indian used-bike market.
 - The dataset represents bike listings and does not confirm actual completed sales.
@@ -124,7 +127,7 @@ Used-Bike-Market-Analysis/
 - Some charts use truncated axes, so small differences may appear larger visually.
 - Findings are based on the available dataset and should be interpreted accordingly.
 
-## 📚 What I Learned
+## What I Learned
 
 Through this project, I improved my practical understanding of:
 
@@ -135,7 +138,7 @@ Through this project, I improved my practical understanding of:
 - Identifying patterns and extracting business insights.
 - Communicating findings through data-driven recommendations.
 
-## 👨‍💻 Author
+## Author
 
 **Saurav Singh**
 
@@ -146,4 +149,4 @@ Aspiring Data Analyst
 
 ---
 
-⭐ If you find this project useful, feel free to explore the dashboards and share your feedback!
+ If you find this project useful, feel free to explore the dashboards and share your feedback!
